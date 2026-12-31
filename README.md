@@ -221,7 +221,7 @@ See [Testing & Validation](TESTING-AND-VALIDATION.md) and [Parent–Child Orches
 **Muhammad Farhan**  
 GitHub: [@Farhanillahiclass](https://github.com/Farhanillahiclass)  
 LinkedIn: [Muhammad Farhan](https://www.linkedin.com/in/muhammadfarhanmrs/)  
-YouTube: [FarhanMRSDeveloper](https://www.youtube.com/@FarhanMRSDeveloper)
+YouTube: [FarhanMRSDeveloper](https://www.youtube.com/@LetsAutomateThat_n8n)
 
 ## About the maintainer
 
@@ -229,7 +229,7 @@ YouTube: [FarhanMRSDeveloper](https://www.youtube.com/@FarhanMRSDeveloper)
 
 - **GitHub:** [@Farhanillahiclass](https://github.com/Farhanillahiclass)
 - **LinkedIn:** [Muhammad Farhan](https://www.linkedin.com/in/muhammadfarhanmrs/)
-- **YouTube:** [FarhanMRSDeveloper](https://www.youtube.com/@FarhanMRSDeveloper)
+- **YouTube:** [FarhanMRSDeveloper](https://www.youtube.com/@LetsAutomateThat_n8n)
 - **Kaggle:** [muhammadfarhanmrs](https://www.kaggle.com/muhammadfarhanmrs)
 - **MRS:** [mrsplatform.tech](https://mrsplatform.tech)
 
